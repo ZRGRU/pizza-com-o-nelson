@@ -1,0 +1,5 @@
+{
+  "name": "Pizza Split",
+  "description": "Aplicativo para organizar e dividir contas de pizza entre amigos, baseado nos requisitos fornecidos.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,15 @@
+{
+  "users": [
+    {
+      "id": "admin1",
+      "name": "Administrador do Sistema",
+      "email": "admin@pizzasplit.com",
+      "role": "admin",
+      "password": "$2b$10$WlAqtFTTNV9Fl62SiIIhsOLqDA2DoKqHScNP0zqTi3J2GWX0XsnKu",
+      "avatarUrl": "/uploads/avatars/admin1-1763488833711.png",
+      "universityId": ""
+    }
+  ],
+  "events": [],
+  "feedback": []
+}

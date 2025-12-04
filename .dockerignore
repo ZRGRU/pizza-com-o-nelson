@@ -1,0 +1,11 @@
+# Ignora a pasta de dependências local
+node_modules
+# Arquivos de log e cache
+npm-debug.log*
+.DS_Store
+# Arquivos de versão (se existirem)
+.git
+.gitignore
+# O próprio Dockerfile e o .dockerignore (opcional)
+Dockerfile
+.dockerignore
