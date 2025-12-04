@@ -120,6 +120,7 @@ Se você deseja mostrar este projeto para amigos ou acessá-lo do celular sem co
     ```bash
     tailscale funnel 3000
     ```
+    > Obs.: Pode usar `tailscale funnel --bg 3000` para rodar em segundo plano e liberar o terminal.
 
 3.  **Pronto!**
     O Tailscale irá gerar uma URL pública segura (ex: `https://seu-pc.nome-tailscale.ts.net`).
